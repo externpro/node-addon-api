@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "catalog": "externpro/node-addon-api",
-  "pins_sha256": "61c6ed1c1ff9af63f23fc0c2539387f9beee2adf0c90b0fd9e1d1bbe99793040",
+  "pins_sha256": "03da983494015b564059e71b6f9d2d04afb09a3aeab792d60926db9ed8758063",
   "aliases": {"BZip2": "bzip2", "Boost": "boost", "CURL": "curl", "Ceres": "ceres-solver", "EXPAT": "libexpat", "Eigen3": "eigen", "GEOS": "geos", "GLEW": "glew", "GTest": "googletest", "HDF5": "hdf5", "Jasper": "jasper", "LibSSH2": "libssh2", "Libssh2": "libssh2", "Lua": "lua", "OpenSSL": "openssl", "Patch": "patch", "Protobuf": "protobuf", "ZLIB": "zlib", "wx": "wxWidgets", "wxwidgets": "wxWidgets"},
   "nodes": {
     "node-addon-api": {"repo": "github.com/externpro/node-addon-api", "tag": "xpv8.5.0.6", "manifest_sha256": "e8b618c18c54b1f6ac939c2d6f1fc2d7abe98a4f617a96afd5557418fae3b130", "origin": "catalog", "desc": "Module for using N-API from C++", "license": "[MIT](https://github.com/nodejs/node-addon-api/blob/v8.5.0/LICENSE.md 'MIT License')", "web": "https://github.com/nodejs/node-addon-api", "upstream": "github.com/nodejs/node-addon-api", "xpdiff": "intro", "base": "v8.5.0"},
